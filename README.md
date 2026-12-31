@@ -17,6 +17,27 @@ I combine practical business and operational planning knowledge with technology 
 
 ---
 
+## Featured project
+
+### NovaRipple
+
+**A local-first supply chain stress tester.** Close a supplier, watch shortages spread across an animated network on a map of Europe, and compare recovery plans across hundreds of Monte Carlo runs.
+
+NovaRipple works in the browser, as a CLI, and as an MCP server for AI agents. Licensed under Apache-2.0.
+
+<p align="center">
+  <a href="https://milad32730.github.io/novaripple/">
+    <img src="https://raw.githubusercontent.com/milad32730/novaripple/main/docs/images/hero.gif" alt="NovaRipple animated supply chain network on a map of Europe after a supplier is closed" width="960">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://milad32730.github.io/novaripple/"><img src="https://img.shields.io/badge/Live_demo-Open_NovaRipple-6574CD?style=for-the-badge" alt="Live demo"></a>
+  <a href="https://github.com/milad32730/novaripple"><img src="https://img.shields.io/badge/Repository-NovaRipple-24292F?style=for-the-badge&logo=github" alt="Repository"></a>
+</p>
+
+---
+
 ## About Me
 
 My professional background is in **tactical planning, supply chain operations, and business process improvement**.
@@ -87,6 +108,7 @@ I'm developing a portfolio of practical applications focused on business operati
 
 | Project | Focus | Status |
 |---|---|---|
+| NovaRipple | Local-first supply chain stress testing | Live |
 | Side Business Intelligence | Business opportunity exploration | Live |
 | Inventory Intelligence | Inventory visibility and replenishment | Planned |
 | Excel Automation Studio | Spreadsheet automation | Planned |
